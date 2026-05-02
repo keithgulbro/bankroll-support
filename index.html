@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bankroll — Support</title>
+  <style>
+    :root {
+      --ink-950: #0B0F14;
+      --ink-50: #F5F3EE;
+      --gold-500: #D4AF37;
+      --felt-700: #0B6E4F;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      background: var(--ink-950);
+      color: var(--ink-50);
+      font-family: -apple-system, "Hoefler Text", Georgia, serif;
+      line-height: 1.6;
+      padding: 4rem 1.5rem;
+    }
+    .container { max-width: 640px; margin: 0 auto; }
+    h1 {
+      font-weight: 900;
+      letter-spacing: -0.02em;
+      font-size: 2.5rem;
+      margin-bottom: 0.25rem;
+    }
+    .tagline {
+      color: var(--gold-500);
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      font-size: 0.75rem;
+      font-weight: 700;
+      margin-bottom: 2.5rem;
+    }
+    h2 {
+      font-weight: 800;
+      font-size: 1.1rem;
+      margin: 2rem 0 0.5rem;
+      color: var(--gold-500);
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+    }
+    p { margin-bottom: 1rem; color: rgba(245, 243, 238, 0.85); }
+    a { color: var(--gold-500); text-decoration: none; border-bottom: 1px solid currentColor; }
+    a:hover { color: var(--ink-50); }
+    .footer {
+      margin-top: 4rem;
+      padding-top: 2rem;
+      border-top: 1px solid rgba(245, 243, 238, 0.1);
+      font-size: 0.85rem;
+      color: rgba(245, 243, 238, 0.5);
+    }
+    code {
+      font-family: "JetBrains Mono", ui-monospace, monospace;
+      background: rgba(212, 175, 55, 0.08);
+      color: var(--gold-500);
+      padding: 0.1em 0.4em;
+      border-radius: 3px;
+      font-size: 0.9em;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>Bankroll</h1>
+    <div class="tagline">Train before you sit.</div>
+
+    <h2>Support</h2>
+    <p>Bankroll is a practice app for serious blackjack players — basic strategy, card counting, full-shoe simulation. No real money.</p>
+    <p>For questions, bug reports, or feedback, email <a href="mailto:keith@nomadadjacent.com">keith@nomadadjacent.com</a>. I read every message.</p>
+
+    <h2>Common questions</h2>
+    <p><strong>Which rules does the strategy chart use?</strong> The default chart is calibrated to Wizard of Odds 6D S17 DAS LS. The chart adapts as you change rules in Settings.</p>
+    <p><strong>How do I reset my stats?</strong> Settings → Data → Wipe All Data. This is irreversible and removes all session history.</p>
+    <p><strong>Which counting systems are supported?</strong> Hi-Lo, KO, Red 7 (suit-aware), Zen, Hi-Opt I, Hi-Opt II, Omega II.</p>
+    <p><strong>Does Bankroll work offline?</strong> Yes. Bankroll is offline-first. No account, no tracking, no ads.</p>
+    <p><strong>Will my stats sync across devices?</strong> Not in v1.0. Optional cloud sync is planned for v2.1.</p>
+
+    <h2>Privacy</h2>
+    <p>Bankroll collects no personal information. See the <a href="privacy.html">privacy policy</a>.</p>
+
+    <div class="footer">
+      <p>Bankroll v1.0 — educational practice app. No real money.<br>
+      &copy; 2026 Nomad Adjacent. All rights reserved.</p>
+    </div>
+  </div>
+</body>
+</html>
